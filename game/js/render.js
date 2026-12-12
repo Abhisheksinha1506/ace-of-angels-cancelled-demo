@@ -182,7 +182,7 @@
     ctx.fillStyle = "#b46bff"; ctx.font = "bold 34px monospace";
     ctx.fillText("HYPERLANE WINGMATES", W / 2, 70);
     ctx.fillStyle = "#9cf"; ctx.font = "12px monospace";
-    ctx.fillText("Unofficial fan game", W / 2, 94);
+    ctx.fillText("Pick your fighter. Hold the lane.", W / 2, 94);
     if (s.screen === "select") {
       // fighter grid
       const perRow = 5, cw = 176, ch = 74, x0 = (W - perRow * cw) / 2, y0 = 130;

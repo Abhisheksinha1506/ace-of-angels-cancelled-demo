@@ -6,5 +6,5 @@
 - [ ] True hyperspace travel between named stars.
 - [ ] More enemy aces with distinct loadouts per sector.
 - [ ] Wingman/allied NPCs (info_alied-style objectives).
-- [ ] Windowed drag-drop UI homage (real game had OS-like panels).
+- [ ] Windowed drag-drop UI (real game had OS-like panels).
 - [ ] Sound effects (laser, explosion, hyperspace).

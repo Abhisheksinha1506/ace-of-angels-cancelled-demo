@@ -3,6 +3,5 @@ retro
 space
 space-combat
 space-sim
-fan-game
 html5-canvas
 javascript

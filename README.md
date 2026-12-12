@@ -4,7 +4,7 @@
 
 Pick from 20 fighters, tune the loadout and fight through hyperspace sectors in a space combat sim.
 
-> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+> Inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
 **Play it:** https://hyperlane-wingmates.vercel.app
 

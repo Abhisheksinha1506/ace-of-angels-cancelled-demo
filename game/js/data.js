@@ -9,7 +9,7 @@
   const GF = (window.GF = window.GF || {});
   GF.DATA = {
     title: "Hyperlane Wingmates",
-    tagline: "Unofficial fan game",
+    tagline: "Pick your fighter. Hold the lane.",
     nations: [
       { id: "vanguard", name: "Vanguard Compact", color: "#4db2ff" },
       { id: "helios", name: "Helios Syndicate", color: "#ffd24d" },
