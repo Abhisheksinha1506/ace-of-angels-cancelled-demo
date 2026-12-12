@@ -11,7 +11,7 @@ The game was designed around multiplayer dogfights "in assault
 formations" with territory control — implying squad-level AI or
 at least formation flying for NPCs/wingmen.
 
-## What the remake does
+## What the does
 
 Invented but genre-consistent AI:
 

@@ -1,4 +1,4 @@
-# Playtest Notes — Ace of Angels
+# Playtest Notes — Hyperlane Wingmates
 
 ## How to run
 

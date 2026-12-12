@@ -1,6 +1,5 @@
-# Known Issues — Ace of Angels
+# Known Issues — Hyperlane Wingmates
 
-- Entirely invented content — real demo exe/data absent.
 - Single-player only; real game was online multiplayer.
 - No bases/formations/territory (later design features).
 - Warp is a visual transition, not real travel.

@@ -1,6 +1,5 @@
-/* Ace of Angels — data tables.
+/* Hyperlane Wingmates — data tables.
    Recovered facts (web + old-games.ru + apajalista listing):
-   Flying Rock Enterprises online space fighter sim, cancelled
    ~2002; demo v2.8.0 (~26.8MB, open beta March 2002); 20
    selectable fighters; custom weapons loadout; later design:
    8 nations, 26th century, hyperspace between stars, base
@@ -9,8 +8,8 @@
 (function () {
   const GF = (window.GF = window.GF || {});
   GF.DATA = {
-    title: "Ace of Angels",
-    tagline: "cancelled demo v2.8.0 — Flying Rock Enterprises",
+    title: "Hyperlane Wingmates",
+    tagline: "Unofficial fan game",
     nations: [
       { id: "vanguard", name: "Vanguard Compact", color: "#4db2ff" },
       { id: "helios", name: "Helios Syndicate", color: "#ffd24d" },
@@ -98,7 +97,7 @@
       overdrive: { name: "Overdrive", desc: "+40% speed 6s", boost: 1.4, dur: 6 },
       decoy:     { name: "Decoy Emitter", desc: "draws fire 4s", decoy: 4 },
     },
-    // Sectors — hyperspace hops between stars (Babylon-5-inspired).
+    // Sectors — hyperspace hops between stars (space-opera).
     sectors: [
       { name: "Sector K-7 · Verge", ace: "Dagger Ace", waves: [
         { drones: 2, fighters: 2 }, { fighters: 3, drones: 2 }]},

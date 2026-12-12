@@ -1,4 +1,4 @@
-/* Ace of Angels — canvas renderer: select/loadout menus, 3D dogfight, HUD. */
+/* Hyperlane Wingmates — canvas renderer: select/loadout menus, 3D dogfight, HUD. */
 (function () {
   const GF = (window.GF = window.GF || {});
   const DATA = GF.DATA, SIM = GF.SIM;
@@ -168,7 +168,7 @@
     ctx.fillStyle = "#000000aa"; ctx.fillRect(0, 0, W, H);
     ctx.fillStyle = s.screen === "dead" ? "#ff5040" : "#7fd4ff";
     ctx.font = "bold 32px monospace"; ctx.textAlign = "center";
-    ctx.fillText(s.screen === "dead" ? "FIGHTER LOST" : "ACE OF ANGELS", W / 2, H / 2 - 40);
+    ctx.fillText(s.screen === "dead" ? "FIGHTER LOST" : "HYPERLANE WINGMATES", W / 2, H / 2 - 40);
     ctx.fillStyle = "#fff"; ctx.font = "15px monospace";
     ctx.fillText(s.msg, W / 2, H / 2);
     ctx.font = "13px monospace"; ctx.fillStyle = "#9cf";
@@ -180,9 +180,9 @@
   function drawSetup(s, ctx) {
     ctx.textAlign = "center";
     ctx.fillStyle = "#b46bff"; ctx.font = "bold 34px monospace";
-    ctx.fillText("ACE OF ANGELS", W / 2, 70);
+    ctx.fillText("HYPERLANE WINGMATES", W / 2, 70);
     ctx.fillStyle = "#9cf"; ctx.font = "12px monospace";
-    ctx.fillText("cancelled demo v2.8.0 — Flying Rock Enterprises tribute", W / 2, 94);
+    ctx.fillText("Unofficial fan game", W / 2, 94);
     if (s.screen === "select") {
       // fighter grid
       const perRow = 5, cw = 176, ch = 74, x0 = (W - perRow * cw) / 2, y0 = 130;

@@ -1,31 +1,12 @@
-# Ace of Angels
+# Hyperlane Wingmates
 
 ![Concept art: White winged fighters break formation through a golden nebula as a hyperspace gate opens.](docs/concept-art.svg)
 
-A fan-made browser tribute to **Ace of Angels**, the cancelled
-online space-combat flight sim by Flying Rock Enterprises — the
-v2.8.0 demo circulated in open beta around March 2002 and the
-game was never released. This project recreates the documented
-fantasy — 20 selectable fighters, custom weapons loadouts,
-hyperspace sectors, named aces — as an original browser dogfight
-game. It is not affiliated with the original developers and
-contains no original code or assets.
+Pick from 20 fighters, tune the loadout and fight through hyperspace sectors in a space combat sim.
 
-## Overview
+> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
-Ace of Angels sits in the lost-cancelled-sim canon alongside
-projects like Babylon 5: Into the Fire — an ambitious early-2000s
-online space fighter where players picked from 20 hulls, designed
-their own weapons loadout, and fought other pilots across the
-Internet. Period reporting describes later layers: eight nations
-in a 26th-century setting, hyperspace travel between stars, base
-building, assault formations, and territory control. The project
-was cancelled before release; the surviving demo was version
-2.8.0.
-
-This archive contains only the generated documentation set and an
-ASCII-art nfo — the demo executable itself is not included, so
-every gameplay detail beyond the period facts is reconstructed.
+**Play it:** https://hyperlane-wingmates.vercel.app
 
 ## Features
 
@@ -53,9 +34,7 @@ every gameplay detail beyond the period facts is reconstructed.
 
 ## How to play / controls
 
-Open `game/index.html` directly in any modern browser — no server
-required. The original control scheme did not survive, so this
-remake uses a genre-standard layout:
+Open `game/index.html` directly in any modern browser — no server required.
 
 | Input | Action |
 |---|---|
@@ -134,34 +113,10 @@ multiplayer, so this is a single-player interpretation; there are
 no bases, formations, territory, or true hyperspace travel
 beyond the transition effect.
 
-## Background / history
-
-Ace of Angels was announced by Flying Rock Enterprises around
-December 2001 as an online space combat sim, entered open beta
-in March 2002 with demo v2.8.0, and was cancelled before release.
-Period sources describe 20 selectable fighters, custom weapons
-loadouts, eight nations, hyperspace travel, base building,
-assault formations, and territory control — with a Babylon 5
-aesthetic and a draggable windowed interface. See
-`wiki/02-source-and-provenance.md` for the full source trail.
-
 ## Credits
 
-- Fan remake, wiki, and documentation: game-factory contributors.
-- Historical research: period listings and reviews (old-games.ru,
-  apajalista, 4Gamer, iDNES, dlh.net) cited in the wiki.
-- Original game concept: Flying Rock Enterprises (not affiliated
-  with this project).
-
-## Disclaimer / no affiliation
-
-This is an unofficial fan project created for documentation and
-educational purposes. It is not affiliated with, endorsed by, or
-connected to Flying Rock Enterprises or any successor entity. All
-code, art, and text in `game/` and `wiki/` are original works
-inspired by period descriptions of the cancelled game.
+- Code, art and text in this repository: the project author, with AI assistance.
 
 ## License
 
-MIT — see `LICENSE`. The MIT license applies to the original
-remake code in this repository only.
+MIT, see [LICENSE](LICENSE). It covers this project's own code, art and text.

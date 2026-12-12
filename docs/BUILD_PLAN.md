@@ -1,4 +1,4 @@
-# Build Plan — Ace of Angels
+# Build Plan — Hyperlane Wingmates
 
 ## Architecture
 
@@ -15,9 +15,6 @@ Vanilla JS static site, zero dependencies, pseudo-3D canvas.
 
 ## Fidelity notes
 
-- 20-fighter roster, custom loadout, hyperspace sectors, aces:
-  recovered from period sources (not the supplied docs, which are
-  all Unknown).
 - All names/stats/missions invented and labeled as such.
 
 ## Verification

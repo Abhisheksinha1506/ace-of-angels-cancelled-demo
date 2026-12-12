@@ -1,4 +1,4 @@
-/* Ace of Angels — input shell + main loop + menu clicks. */
+/* Hyperlane Wingmates — input shell + main loop + menu clicks. */
 (function () {
   const GF = (window.GF = window.GF || {});
   const SIM = GF.SIM, RENDER = GF.RENDER, DATA = GF.DATA;

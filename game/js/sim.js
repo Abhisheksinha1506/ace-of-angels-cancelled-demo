@@ -1,4 +1,4 @@
-/* Ace of Angels — pure simulation core.
+/* Hyperlane Wingmates — pure simulation core.
    Pseudo-3D space dogfight with fighter select, weapon loadout,
    devices, and hyperspace sector progression. GF_SIM API. */
 (function () {
@@ -312,7 +312,7 @@
       } else {
         s.score += DATA.scoring.campaignBonus;
         s.screen = "victory";
-        s.msg = "All sectors cleared — ace of angels";
+        s.msg = "All sectors cleared — hyperlane wingmates";
       }
     }
   }

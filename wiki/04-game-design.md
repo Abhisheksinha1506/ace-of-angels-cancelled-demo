@@ -7,7 +7,7 @@ loadout, dogfight other pilots across the Internet; later layers
 added nations, bases, formations, territory, and hyperspace
 jumps. The v2.8.0 demo was a late build of that vision.
 
-## The fan remake loop
+## The loop
 
 1. **Hangar — fighter select**: 20 hulls across 4 nations with
    different hull/shield/armor/speed/turn/hardpoint trade-offs.

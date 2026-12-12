@@ -1,6 +1,6 @@
 # Content Catalog
 
-## Recovered facts
+## facts
 
 - 20 selectable fighters (demo listing, verbatim count)
 - Custom weapons loadout per fighter
@@ -10,7 +10,7 @@
 - Windowed/drag-drop UI; dynamic gameplay; on-line focus
 - Demo v2.8.0, ~26.8 MB, open beta March 2002
 
-## Invented for the remake (clearly labeled)
+## Invented for the (clearly labeled)
 
 - 20 fighter names: angel/ace theme (Seraph Interceptor,
   Razor Kestrel, Void Regent, Monolith Seraph, Eclipse Fang…)

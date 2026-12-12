@@ -1,4 +1,4 @@
-/* Headless smoke test — Ace of Angels sim. */
+/* Headless smoke test — Hyperlane Wingmates sim. */
 global.window = {};
 require("../js/data.js");
 require("../js/sim.js");
