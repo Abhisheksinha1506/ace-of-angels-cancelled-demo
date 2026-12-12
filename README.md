@@ -1,5 +1,7 @@
 # Ace of Angels
 
+![Concept art: White winged fighters break formation through a golden nebula as a hyperspace gate opens.](docs/concept-art.svg)
+
 A fan-made browser tribute to **Ace of Angels**, the cancelled
 online space-combat flight sim by Flying Rock Enterprises — the
 v2.8.0 demo circulated in open beta around March 2002 and the
